@@ -1,0 +1,38 @@
+{
+  "id": "./",
+  "name": "ERP - FOCUS PLASTIC",
+  "short_name": "FOCUS ERP",
+  "description": "ระบบบริหารจัดการองค์กร NTSDBTHAI ERP SYSTEM สำหรับงานผลิต คลังสินค้า ควบคุมคุณภาพ และระบบเอกสาร QMS",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e8f2fc",
+  "theme_color": "#1e3a5f",
+  "lang": "th",
+  "dir": "ltr",
+  "categories": [
+    "business",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
